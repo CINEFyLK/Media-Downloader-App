@@ -29,6 +29,10 @@
 Whether you need 4K 60fps video downloads, high-bitrate MP3 conversions, or a clean local UI without intrusive ads, Kyrexi delivers a premium desktop-class experience.
 
 ---
+<p align="center">
+  <img src="image/image2.png" alt="Kyrexi Media Downloader Banner" width="100%" />
+</p>
+---
 
 ## ✨ Features That Make It Cool
 
